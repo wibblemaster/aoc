@@ -1,6 +1,3 @@
-Now is the time
-For all good men
-To come to the aid
-Of their party
+Just a placeholder for the 2025 AOC competition
 
 Which is nice
